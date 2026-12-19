@@ -122,6 +122,6 @@ hl.window_rule({
 })
 
 hl.window_rule({
-  match = { class = "(discord|vesktop|org.telegram.desktop)" },
+  match = { class = "(com.discord.libdiscord|vesktop|org.telegram.desktop)" },
   workspace = "7 silent",
 })

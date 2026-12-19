@@ -70,7 +70,7 @@ ruled.client.connect_signal("request::rules", function()
   })
 
   ruled.client.append_rule({
-    rule = { class = "discord" },
+    rule = { class = "com.discord.libdiscord" },
     properties = { screen = 1, tag = "4" },
   })
 

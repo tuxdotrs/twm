@@ -47,7 +47,7 @@ awful.keyboard.append_global_keybindings({
   end, { description = "open browser", group = "launcher" }),
 
   awful.key({ modkey }, "d", function()
-    awful.spawn("discord")
+    awful.spawn("discord-phoenix")
   end, { description = "open discord", group = "launcher" }),
 
   awful.key({ modkey }, "g", function()
